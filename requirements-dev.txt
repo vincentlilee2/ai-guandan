@@ -1,0 +1,5 @@
+pytest>=8.2
+# pytest.ini 设了 asyncio_mode = auto，async 测试必须装 pytest-asyncio，
+# 否则 CI（干净环境只装 requirements-dev.txt）里 async 用例全部报
+# "async def functions are not natively supported" 而失败。
+pytest-asyncio>=1.0
